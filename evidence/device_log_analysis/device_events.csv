@@ -1,0 +1,11 @@
+ms,type,http,entry,upload_ms,from,to,p,cause
+35225,cloud,200.0,6,2889.0,,,,
+38231,state,,,,NORMAL,WARNING,0.518,
+40238,state,,,,WARNING,ALARM,0.518,AI
+53304,cloud,200.0,7,2932.0,,,,
+64336,state,,,,ALARM,NORMAL,0.184,
+72358,state,,,,NORMAL,ALARM,0.184,HEAT rule
+73371,cloud,200.0,8,2889.0,,,,
+76379,silence,,,,,,,
+82403,state,,,,ALARM,NORMAL,0.184,
+93446,cloud,200.0,9,2893.0,,,,

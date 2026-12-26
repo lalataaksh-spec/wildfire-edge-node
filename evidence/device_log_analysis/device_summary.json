@@ -1,0 +1,55 @@
+{
+  "samples": 76,
+  "duration_s": 75.3,
+  "latency_us": {
+    "mean": 400.6,
+    "median": 461.0,
+    "p95": 464.0,
+    "max": 465.0
+  },
+  "time_in_state_s": {
+    "NORMAL": 40,
+    "WARNING": 2,
+    "ALARM": 34
+  },
+  "alarm_confirmation_delay_s": [
+    2.01
+  ],
+  "state_changes": [
+    {
+      "from": "NORMAL",
+      "to": "WARNING",
+      "p": 0.518,
+      "cause": ""
+    },
+    {
+      "from": "WARNING",
+      "to": "ALARM",
+      "p": 0.518,
+      "cause": "AI"
+    },
+    {
+      "from": "ALARM",
+      "to": "NORMAL",
+      "p": 0.184,
+      "cause": ""
+    },
+    {
+      "from": "NORMAL",
+      "to": "ALARM",
+      "p": 0.184,
+      "cause": "HEAT rule"
+    },
+    {
+      "from": "ALARM",
+      "to": "NORMAL",
+      "p": 0.184,
+      "cause": ""
+    }
+  ],
+  "cloud_uploads": {
+    "attempts": 4,
+    "http_200": 4,
+    "mean_upload_ms": 2901.0
+  }
+}
