@@ -1,0 +1,16 @@
+{
+  "features": [
+    "Humidity[%]",
+    "TVOC[ppb]",
+    "eCO2[ppm]",
+    "Raw H2",
+    "Raw Ethanol",
+    "PM2.5"
+  ],
+  "calibration_s": 30,
+  "threshold": 0.4,
+  "params": 257,
+  "macs": 232,
+  "max_abs_diff_keras_vs_c": 1.1920928955078125e-07,
+  "protocol_B_test_F1": 0.9207246563021971
+}
