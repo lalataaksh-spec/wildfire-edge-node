@@ -1,0 +1,5 @@
+# Never commit API keys
+secrets.h
+wokwi/secrets.h
+__pycache__/
+.ipynb_checkpoints/
