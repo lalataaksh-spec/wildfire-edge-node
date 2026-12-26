@@ -5,7 +5,7 @@ Author: Lalataaksh S
 
 **Live simulation:** https://wokwi.com/projects/484470126827287553  
 **Cloud dashboard:** ThingSpeak channel 3629558 (private; see `evidence/thingspeak_dashboard.png`)  
-**Report:** `report/Wildfire_EdgeAI_Report.docx`
+**Report:** submitted separately through the university portal (not published here)
 
 A low-cost sensor node that fuses humidity, gas (TVOC, eCO2, raw H2, raw ethanol) and PM2.5 readings. After a 30 s
 self-calibration it runs a 257-parameter neural network **on the ESP32-S3** every second, raises a debounced local alarm
@@ -28,7 +28,6 @@ self-calibration it runs a 257-parameter neural network **on the ESP32-S3** ever
 | `colab/` | Training notebook, device-log analysis (`analyse_device_log.py`), parity test (`replay_parity_test.c`), false-alarm analysis |
 | `wokwi/` | `sketch.ino`, `fire_model.h`, `model_params.h`, `test_vectors.h`, `diagram.json`, `libraries.txt`, `secrets_example.h` |
 | `evidence/` | Colab outputs, Wokwi screenshots, ThingSpeak dashboard, serial log and its Python analysis, report diagrams |
-| `report/` | Technical report (Word) |
 
 ## Quick start
 1. **Train (optional):** open `colab/WildfireNode_TinyML_Training.ipynb` in Google Colab, then choose *Runtime > Run all*.
@@ -37,7 +36,7 @@ self-calibration it runs a 257-parameter neural network **on the ESP32-S3** ever
 3. **Run:** wait 30 s for calibration, then move the sliders or the DHT22 values.
    Press **REPLAY** for the on-device parity test and **SILENCE** to mute the buzzer.
 
-The full user guide is in Appendix A of the report.
+The full user guide is in Appendix A of the submitted report.
 
 ## Security note
 `secrets.h` is excluded by `.gitignore`. Never commit API keys.
